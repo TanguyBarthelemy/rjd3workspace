@@ -84,7 +84,7 @@ rws$processing$sap1$series_4
 #> [1] ""
 #> 
 #> $id
-#> [1] "d828c537-3441-4f89-8660-2182ac632577"
+#> [1] "7492ed4c-dbdd-4cb5-aff9-1504ecb63d32"
 #> 
 #> attr(,"class")
 #> [1] "JD3_TSMONIKER"
@@ -369,6 +369,6 @@ rws$processing$sap1$series_4
 
 # Writing the workspace
 save_workspace(jws, file.path(dir, "workspace.xml"))
-#> The workspace will be written to /tmp/Rtmp5pQ5wU/workspace.xml.
+#> The workspace will be written to /tmp/Rtmp8tGC7E/workspace.xml.
 # }
 ```
